@@ -4,9 +4,9 @@
 
 1.Change the web service needed for your project and deploy it to cloud
 
-Source code link: https://github.com/Harish-Chandra95/Icp-10/tree/master/Source
+**Source code link:** https://github.com/Harish-Chandra95/Icp-10/tree/master/Source
 
-Steps for creating the application and deploying in the Heroku cloud.
+**Steps for creating the application and deploying in the Heroku cloud.**
 
 1.Created an account in Heroku so that we can create a web application and deploy in the Heroku cloud.
 
@@ -28,7 +28,7 @@ Heroku Git location.
 9.After pushing the code we can open the through Heroku local web or we can open the application using Open App on the 
 Heroku app that is created.
 
-Below are the Screenshots of the Heroku app deployment.
+**Below are the Screenshots of the Heroku app deployment.**
 
 ![](https://github.com/Harish-Chandra95/Icp-10/blob/master/Documentation/commands%20ss.png)
 
