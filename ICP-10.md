@@ -18,9 +18,7 @@ Steps for creating the application and deploying in the Heroku cloud.
 
 5.Signed into the Heroku account by entering the credentials in the terminal.
 
-6.Created an app in the Heroku account so that it will create two links for pushing the code into remote Heroku Git
-
-location and also for fetching the application remotely by using Heroku create command.
+6.Created an app in the Heroku account so that it will create two links for pushing the code into remote Heroku Git location and also for fetching the application remotely by using Heroku create command.
 
 7.After creating the app in Heroku we need to push the code into Heroku Git location so that the application can be remotely accessible.
 
